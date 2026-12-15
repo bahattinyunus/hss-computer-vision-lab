@@ -15,10 +15,15 @@ tempCodeRunnerFile.py
 # Jupyter Notebook geçici kayıtları
 .ipynb_checkpoints/
 
-# Ödev ve deneme çıktıları
+# Ödev, telemetri, model ve deneme çıktıları
 cikti.mp4
+telemetri.jsonl
+kilit_ani.jpg
 *.out.jpg
 *.out.png
+*.pt
+*.onnx
+runs/
 
 # İşletim sistemi dosyaları
 .DS_Store
