@@ -1,0 +1,25 @@
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortamlar (Virtual Environments)
+.venv/
+venv/
+env/
+
+# VS Code yerel ayarları ve Code Runner geçici dosyası
+.vscode/
+tempCodeRunnerFile.py
+
+# Jupyter Notebook geçici kayıtları
+.ipynb_checkpoints/
+
+# Ödev ve deneme çıktıları
+cikti.mp4
+*.out.jpg
+*.out.png
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
