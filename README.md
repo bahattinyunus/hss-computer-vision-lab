@@ -1,25 +1,25 @@
 <p align="center">
-  <img src="assets/lab_banner.jpg" alt="HSS Computer Vision Lab - 10 Derslik Külliyat Banner" width="100%" />
+  <img src="assets/lab_banner.jpg" alt="HSS Computer Vision Lab - 16 Derslik Tam Külliyat Banner" width="100%" />
 </p>
 
 <h1 align="center">HSS Computer Vision Lab</h1>
 
 <p align="center">
-  Sıfırdan gerçek zamanlı hedef takibine, derin öğrenmeye (YOLO), Kalman & PID kontrolüne, ArUco konumlandırmaya ve uçtan uca HSS/İHA mimarisine uzanan <strong>10 derslik kapsamlı Python & OpenCV külliyatı</strong>.
+  Sıfırdan klasik görüntü işlemeye, YOLO & ByteTrack'e, Kalman & PID kontrolüne, Stereo 3D'ye, OCR'a, Vision Transformers (ViT/CLIP/SAM) & VLM'lere, Termal/Gece Görüşüne ve gömülü Edge AI (INT8/TensorRT/ROS 2) mimarisine uzanan <strong>16 derslik kapsamlı Python & OpenCV külliyatı</strong>.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.9+" />
   <img src="https://img.shields.io/badge/OpenCV-4.x-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV 4.x" />
   <img src="https://img.shields.io/badge/NumPy-Matris%20İşlemleri-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/10%20Ders-Tam%20Külliyat-10B981?style=for-the-badge" alt="10 Ders Tam Külliyat" />
+  <img src="https://img.shields.io/badge/16%20Ders-Tam%20Külliyat-10B981?style=for-the-badge" alt="16 Ders Tam Külliyat" />
 </p>
 
 ---
 
 ## İçindekiler
 
-- [10 Derslik Müfredat](#10-derslik-müfredat)
+- [16 Derslik Tam Müfredat](#16-derslik-tam-müfredat)
 - [Kurulum ve Çalışma Yöntemi](#kurulum-ve-çalışma-yöntemi)
 - [Klasör Yapısı](#klasör-yapısı)
 - [Görsel Kavram Haritaları](#görsel-kavram-haritaları)
@@ -29,9 +29,9 @@
 
 ---
 
-## 10 Derslik Müfredat
+## 16 Derslik Tam Müfredat
 
-Her ders kendi klasöründe; **açıklamalı Jupyter Notebook ders notu**, tek başına çalışan **`deneme.py`** dosyası, ders içi **kendin dene (🧪)** alıştırması ve **4 uygulamalı ödev (📝)** içerir.
+Her ders kendi klasöründe; **açıklamalı Jupyter Notebook ders notu**, dış bağımlılık gerektirmeden tek başına çalışan **`deneme.py`** dosyası, ders içi **kendin dene (🧪)** alıştırması ve **4 uygulamalı ödev (📝)** içerir.
 
 ### Faz 1 — Temeller ve Klasik Görüntü İşleme (Ders 1–4)
 
@@ -42,21 +42,32 @@ Her ders kendi klasöründe; **açıklamalı Jupyter Notebook ders notu**, tek b
 | **Ders 3** | **İleri OpenCV** | Renk uzayları (`HSV`, `LAB`), kanal ayırma (`split/merge`), `medianBlur` & `bilateralFilter`, bitwise & HSV hedef maskeleme (`inRange`), Otsu & Adaptif eşikleme, gradyanlar, histogramlar | [Ders3/](Ders3/) • [Notebook](Ders3/Ders3_Ileri_OpenCV.ipynb) |
 | **Ders 4** | **Klasik Nesne Tespiti, Takip & YOLO'ya Giriş** | Haar Cascade yüz tespiti, canlı FPS ölçümü, HSS hedef kilitlenme HUD & sapma vektörü (`dx, dy`), MOG2 hareket takibi, YOLOv8'e giriş | [Ders4/](Ders4/) • [Notebook](Ders4/Ders4_Nesne_Tespiti_ve_Takip.ipynb) |
 
-### Faz 2 — Derin Öğrenme, Takip, Kontrol ve Geometri (Ders 5–7)
+### Faz 2 — Derin Öğrenme, Takip, Kontrol ve Geometri (Ders 5–8)
 
 | Ders | Başlık | İçerik & Öne Çıkan Kavramlar | Klasör / Notebook |
 | :---: | :--- | :--- | :--- |
-| **Ders 5** | **YOLO Derinlemesine & Özel Veri Seti Eğitimi** | IoU & NMS (`cv.dnn.NMSBoxes`), `conf` & sınıf filtreleme, video üzerinde YOLO + `dx, dy` HUD, özel veri seti (`.txt`, `data.yaml`), `model.train()`, `Precision / Recall / mAP` | [Ders5/](Ders5/) • [Notebook](Ders5/Ders5_YOLO_ve_Ozel_Egitim.ipynb) |
-| **Ders 6** | **Çoklu Nesne Takibi, Kalman Filtresi & PID Kontrol** | Centroid Tracker, hedef izi (`deque`), YOLO + **ByteTrack**, `cv.KalmanFilter` ile konum/hız tahmini, `dx, dy` hatasından servo/gimbal komutu üreten **PID Kontrolör** simülasyonu | [Ders6/](Ders6/) • [Notebook](Ders6/Ders6_Tracking_Kalman_ve_PID.ipynb) |
-| **Ders 7** | **Perspektif (Homografi), Mesafe Tahmini & ArUco** | 4 noktalı `warpPerspective` kuşbakışı dönüşüm, Pinhole kamera modeli (`Z = (F × W) / P`), **ArUco Marker** üretme/tespit (`cv.aruco`), otonom iniş HUD'u, lens kalibrasyonu (`undistort`) | [Ders7/](Ders7/) • [Notebook](Ders7/Ders7_Perspektif_Mesafe_ve_ArUco.ipynb) |
+| **Ders 5** | **YOLO Derinlemesine & Özel Veri Seti Eğitimi** | IoU & NMS (`cv.dnn.NMSBoxes`), `conf` & sınıf filtreleme, video + `dx, dy` HUD, özel veri seti (`.txt`, `data.yaml`), `model.train()`, `Precision / Recall / mAP` | [Ders5/](Ders5/) • [Notebook](Ders5/Ders5_YOLO_ve_Ozel_Egitim.ipynb) |
+| **Ders 6** | **Çoklu Nesne Takibi, Kalman Filtresi & PID Kontrol** | Centroid Tracker, hedef izi (`deque`), YOLO + **ByteTrack**, `cv.KalmanFilter` konum/hız tahmini, `dx, dy` hatasından servo/gimbal komutu üreten **PID Kontrolör** | [Ders6/](Ders6/) • [Notebook](Ders6/Ders6_Tracking_Kalman_ve_PID.ipynb) |
+| **Ders 7** | **Perspektif (Homografi), Mesafe Tahmini & ArUco** | 4 noktalı `warpPerspective` kuşbakışı dönüşüm, Pinhole kamera modeli (`Z = (F × W) / P`), **ArUco Marker** üretme/tespit (`cv.aruco`), otonom iniş HUD'u, lens kalibrasyonu | [Ders7/](Ders7/) • [Notebook](Ders7/Ders7_Perspektif_Mesafe_ve_ArUco.ipynb) |
+| **Ders 8** | **Öznitelik Eşleştirme, Optik Akış & Panorama** | Harris, Shi-Tomasi, **ORB**, `BFMatcher` + Lowe's Ratio Test + RANSAC Homografi, **Lucas-Kanade** & **Farneback** Optik Akış (GPS'siz İHA hareket analizi), `cv.Stitcher` panorama | [Ders8/](Ders8/) • [Notebook](Ders8/Ders8_Feature_Matching_ve_Optik_Akis.ipynb) |
 
-### Faz 3 — İleri Görüntü İşleme, Yapay Zekâ Görevleri ve Sistem Mimarisi (Ders 8–10)
+### Faz 3 — Segmentasyon, Sistem Mimarisi, OCR ve 3D Görüş (Ders 9–12)
 
 | Ders | Başlık | İçerik & Öne Çıkan Kavramlar | Klasör / Notebook |
 | :---: | :--- | :--- | :--- |
-| **Ders 8** | **Öznitelik Eşleştirme, Optik Akış & Panorama** | Harris, Shi-Tomasi, **ORB**, `BFMatcher` + Lowe's Ratio Test + RANSAC Homografi, **Lucas-Kanade** & **Farneback** Optik Akış (GPS'siz İHA hız/hareket analizi), `cv.Stitcher` panorama | [Ders8/](Ders8/) • [Notebook](Ders8/Ders8_Feature_Matching_ve_Optik_Akis.ipynb) |
-| **Ders 9** | **Segmentasyon, Poz Tahmini (Pose) & OBB** | K-Means renk kümeleme, **GrabCut** ön plan/arka plan ayırma, **Watershed** ile bitişik nesne sayma, `yolov8n-seg` piksel maskesi, `yolov8n-pose` iskelet eklemleri, hava görüntüleri için **OBB** | [Ders9/](Ders9/) • [Notebook](Ders9/Ders9_Segmentasyon_ve_Pose.ipynb) |
-| **Ders 10** | **HSS / İHA Sistem Mimarisi, Optimizasyon & Capstone** | `time.perf_counter` profilleme, **Multi-Threaded** kamera okuma (`ThreadedVideoStream`), ONNX/TensorRT/OpenVINO, **Durum Makinesi** (`SEARCHING → TRACKING → LOCKED → LOST`), JSONL telemetri & **Büyük Capstone** | [Ders10/](Ders10/) • [Notebook](Ders10/Ders10_HSS_Mimari_Optimizasyon_Capstone.ipynb) |
+| **Ders 9** | **Segmentasyon, Poz Tahmini (Pose) & OBB** | K-Means renk kümeleme, **GrabCut** ön plan ayırma, **Watershed** bitişik nesne sayma, `yolov8n-seg` piksel maskesi, `yolov8n-pose` iskelet eklemleri, hava görüntüleri için **OBB** | [Ders9/](Ders9/) • [Notebook](Ders9/Ders9_Segmentasyon_ve_Pose.ipynb) |
+| **Ders 10** | **HSS / İHA Sistem Mimarisi, Optimizasyon & Capstone** | `time.perf_counter` profilleme, **Multi-Threaded** kamera (`ThreadedVideoStream`), ONNX/TensorRT, **Durum Makinesi** (`SEARCHING → TRACKING → LOCKED → LOST`), JSONL telemetri & Capstone | [Ders10/](Ders10/) • [Notebook](Ders10/Ders10_HSS_Mimari_Optimizasyon_Capstone.ipynb) |
+| **Ders 11** | **OCR, Otomatik Belge Tarama & Plaka Okuma** | 4 köşeli CamScanner belge tarayıcı (`approxPolyDP` + `warpPerspective`), `cv.matchTemplate` karakter okuma, morfolojik plaka tespiti, `EasyOCR` / `Tesseract` / `PaddleOCR`, `minAreaRect` deskew | [Ders11/](Ders11/) • [Notebook](Ders11/Ders11_OCR_ve_Belge_Tarama.ipynb) |
+| **Ders 12** | **Stereo 3D Derinlik, Nokta Bulutu & Depth Anything** | Epipolar geometri, `Z = (f × B) / d`, `StereoBM` vs `StereoSGBM`, 3 koridorlu İHA engel sakınma, 3D Nokta Bulutu (`.ply`), monoküler derinlik (**Depth Anything V2**) | [Ders12/](Ders12/) • [Notebook](Ders12/Ders12_Stereo_3D_ve_Derinlik.ipynb) |
+
+### Faz 4 — Biyometri, Modern Yapay Zekâ (VLM), Termal ve Edge AI (Ders 13–16)
+
+| Ders | Başlık | İçerik & Öne Çıkan Kavramlar | Klasör / Notebook |
+| :---: | :--- | :--- | :--- |
+| **Ders 13** | **Yüz Tanıma, Biyometrik Embedding & Güvenlik** | Detection vs 1:1 Verification vs 1:N Identification, göz açısıyla yüz hizalama, **Embedding & Kosinüs Benzerliği**, ArcFace / `DeepFace`, **Liveness (Anti-Spoofing)** & KVKK | [Ders13/](Ders13/) • [Notebook](Ders13/Ders13_Yuz_Tanima_ve_Embedding.ipynb) |
+| **Ders 14** | **Vision Transformers (ViT), CLIP, SAM & VLM** | Patch Embedding & Global Self-Attention, **CLIP** Zero-Shot arama, **YOLO-World** Open-Vocabulary tespit, **SAM (Segment Anything)**, Dual-Speed (YOLO + **VLM**) İHA yer istasyonu | [Ders14/](Ders14/) • [Notebook](Ders14/Ders14_ViT_CLIP_SAM_ve_VLM.ipynb) |
+| **Ders 15** | **Termal / IR Görüntü İşleme & Gece Görüşü** | **Gamma LUT** (50× hızlı), **LAB-CLAHE** renk bozmadan gece görüşü, sis giderme (Dehazing), `COLORMAP_INFERNO` **Hotspot** tespiti, **RGB + Termal Sensör Füzyonu** | [Ders15/](Ders15/) • [Notebook](Ders15/Ders15_Termal_Gece_Gorusu_ve_Iyilestirme.ipynb) |
+| **Ders 16** | **Edge AI, Quantization (INT8), ROS 2, MAVLink & MLOps** | Jetson Orin / RPi 5 + Hailo, **FP32 → INT8 Quantization** matematiği, TensorRT / OpenVINO, **GStreamer & RTSP/UDP**, **ROS 2 (`cv_bridge`) & MAVLink**, Active Learning MLOps | [Ders16/](Ders16/) • [Notebook](Ders16/Ders16_Edge_AI_Quantization_ROS2_MLOps.ipynb) |
 
 ---
 
@@ -79,15 +90,19 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-> **Opsiyonel (Ders 4, 5, 6, 9, 10 derin öğrenme / YOLO örnekleri için):**
-> `pip install ultralytics`
-> *(Not: Her dersin `deneme.py` dosyası ve klasik OpenCV hücreleri `ultralytics` olmadan da doğrudan çalışır.)*
+> **Opsiyonel Derin Öğrenme / OCR / VLM Paketleri:**
+> - Ders 4, 5, 6, 9, 10, 14, 16 (YOLO / SAM / Export): `pip install ultralytics`
+> - Ders 11 (OCR): `pip install easyocr`
+> - Ders 12 & 14 (Depth Anything / CLIP): `pip install transformers torch pillow`
+> - Ders 13 (ArcFace): `pip install deepface`
+>
+> *(Not: Tüm 16 dersin `deneme.py` dosyaları ve klasik OpenCV hücreleri ekstra indirme olmadan yalnızca `requirements.txt` ile doğrudan çalışır!)*
 
 ### 2. Dersler nasıl işlenir?
 
 > **Önemli:** Notebook dosyaları Jupyter içinde çalıştırılmak için değil, **ders notu ve kod deposu** olarak hazırlanmıştır. `cv.imshow()` pencereleri terminalden çalıştırılan `.py` script'lerinde çok daha kararlı çalışır.
 
-1. Çalışacağın dersin klasörüne gir (örneğin `cd Ders6`).
+1. Çalışacağın dersin klasörüne gir (örneğin `cd Ders12`).
 2. O klasördeki `.ipynb` dosyasını aç, sıradaki kod hücresini kopyalayıp **`deneme.py`** içine yapıştır.
 3. Terminalde çalıştır:
    ```bash
@@ -102,30 +117,26 @@ pip install -r requirements.txt
 
 ```text
 hss-computer-vision-lab/
-├── README.md                                       # Ana eğitim rehberi (bu dosya)
-├── requirements.txt                                # Python bağımlılıkları
+├── README.md                                        # Ana eğitim rehberi (bu dosya)
+├── requirements.txt                                 # Temel Python bağımlılıkları
 ├── .gitignore
-├── assets/                                         # Özel eğitim infografikleri ve banner'lar
-│   ├── lab_banner.jpg                              # 10 derslik ana hero banner
-│   ├── banner.jpg                                  # Ders 2 banner
-│   ├── bgr_ve_koordinat.jpg                        # Koordinat sistemi & BGR sırası
-│   ├── pipeline_akis.jpg                           # Klasik görüntü işleme akışı
-│   ├── hsv_ve_maskeleme.jpg                        # HSV renk maskeleme & hedef kilitlenme
-│   ├── tracking_kalman_pid.jpg                     # ByteTrack + Kalman + PID kontrol döngüsü
-│   └── mesafe_aruco_homografi.jpg                  # Pinhole mesafe tahmini, Homografi & ArUco
-├── Resources/                                      # Tüm derslerin paylaştığı ortak veri seti
-│   ├── Photos/                                     # cat.jpg, cats.jpg, group 1.jpg, lady.jpg, park.jpg, ...
-│   └── Videos/                                     # dog.mp4, kitten.mp4
+├── assets/                                          # 9 adet özel eğitim infografiği ve banner
+│   ├── lab_banner.jpg                               # 16 derslik ana hero banner
+│   ├── banner.jpg                                   # Ders 2 banner
+│   ├── bgr_ve_koordinat.jpg                         # Koordinat sistemi & BGR sırası
+│   ├── pipeline_akis.jpg                            # Klasik görüntü işleme akışı
+│   ├── hsv_ve_maskeleme.jpg                         # HSV renk maskeleme & hedef kilitlenme
+│   ├── tracking_kalman_pid.jpg                      # ByteTrack + Kalman + PID kontrol döngüsü
+│   ├── mesafe_aruco_homografi.jpg                   # Pinhole mesafe tahmini, Homografi & ArUco
+│   ├── stereo_3d_ve_termal.jpg                      # Stereo 3D derinlik & Termal / Gece görüşü
+│   └── vlm_sam_ve_edge_ai.jpg                       # ViT/CLIP/SAM & Edge AI (INT8 / ROS 2)
+├── Resources/                                       # Tüm derslerin paylaştığı ortak veri seti
+│   ├── Photos/                                      # cat.jpg, cats.jpg, group 1.jpg, lady.jpg, park.jpg, ...
+│   └── Videos/                                      # dog.mp4, kitten.mp4
 ├── Ders1/  ... Ders1_NumPy_ve_Goruntu_Temelleri.ipynb
 ├── Ders2/  ... Ders2_OpenCV_Temeller.ipynb
-├── Ders3/  ... Ders3_Ileri_OpenCV.ipynb
-├── Ders4/  ... Ders4_Nesne_Tespiti_ve_Takip.ipynb
-├── Ders5/  ... Ders5_YOLO_ve_Ozel_Egitim.ipynb
-├── Ders6/  ... Ders6_Tracking_Kalman_ve_PID.ipynb
-├── Ders7/  ... Ders7_Perspektif_Mesafe_ve_ArUco.ipynb
-├── Ders8/  ... Ders8_Feature_Matching_ve_Optik_Akis.ipynb
-├── Ders9/  ... Ders9_Segmentasyon_ve_Pose.ipynb
-└── Ders10/ ... Ders10_HSS_Mimari_Optimizasyon_Capstone.ipynb
+├── ...
+└── Ders16/ ... Ders16_Edge_AI_Quantization_ROS2_MLOps.ipynb
 ```
 
 ---
@@ -157,6 +168,16 @@ hss-computer-vision-lab/
   <img src="assets/mesafe_aruco_homografi.jpg" alt="Pinhole Mesafe Tahmini, Homografi ve ArUco Marker" width="95%" />
 </p>
 
+### 6. Stereo 3D Derinlik Haritası ve Termal / Gece Görüşü (Ders 12 & 15)
+<p align="center">
+  <img src="assets/stereo_3d_ve_termal.jpg" alt="Stereo 3D Derinlik ve Termal Görüntü İşleme" width="95%" />
+</p>
+
+### 7. Modern Yapay Zekâ (ViT / CLIP / SAM) ve Gömülü Edge AI (Ders 14 & 16)
+<p align="center">
+  <img src="assets/vlm_sam_ve_edge_ai.jpg" alt="Modern Yapay Zekâ ve Gömülü Edge AI" width="95%" />
+</p>
+
 ---
 
 ## OpenCV & CV Mühendisliği Hızlı Başvuru Tablosu
@@ -175,8 +196,14 @@ hss-computer-vision-lab/
 | ByteTrack & Kalman | `model.track(frame, persist=True)` / `cv.KalmanFilter(4, 2)` | 6 |
 | Homografi & ArUco | `cv.warpPerspective(img, M, (w, h))` / `cv.aruco.ArucoDetector(dict, params)` | 7 |
 | ORB & Optik Akış | `cv.ORB_create()` + `cv.BFMatcher(cv.NORM_HAMMING)` / `cv.calcOpticalFlowFarneback(...)` | 8 |
-| GrabCut & Watershed | `cv.grabCut(...)` / `cv.watershed(img, markers)` / `YOLO('yolov8n-seg.pt')` | 9 |
-| ONNX Export & Threading | `model.export(format='onnx')` / `ThreadedVideoStream` + `Enum` State Machine | 10 |
+| GrabCut, Watershed & Seg | `cv.grabCut(...)` / `cv.watershed(img, markers)` / `YOLO('yolov8n-seg.pt')` | 9 |
+| Threading & State Machine | `ThreadedVideoStream` + `Enum` (`SEARCHING → TRACKING → LOCKED`) | 10 |
+| Belge Tarama & OCR | `cv.approxPolyDP(...)` + `cv.warpPerspective(...)` / `cv.matchTemplate(...)` | 11 |
+| Stereo 3D Derinlik | `cv.StereoSGBM_create(...)` → `Z = (f * B) / d` → `cv.COLORMAP_TURBO` | 12 |
+| Yüz Embedding & Benzerlik | `vektor / np.linalg.norm(vektor)` → `np.dot(e1, e2)` (Kosinüs Benzerliği) | 13 |
+| Zero-Shot & SAM | `YOLOWorld(...)` / `SAM('sam2_b.pt')` / `CLIP` | 14 |
+| Gece Görüşü & Termal | `cv.LUT(img, tablo)` / `cv.createCLAHE(...)` / `cv.COLORMAP_INFERNO` | 15 |
+| INT8 Quantization & Edge | `scale = max(|W|)/127` → `model.export(format='engine', half=True)` / ROS 2 | 16 |
 
 ---
 
@@ -195,4 +222,5 @@ hss-computer-vision-lab/
 
 - [jasmcaus/opencv-course (freeCodeCamp OpenCV Kursu)](https://github.com/jasmcaus/opencv-course)
 - [OpenCV Resmi Python Dokümantasyonu](https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html)
-- [Ultralytics YOLO Dokümantasyonu](https://docs.ultralytics.com/)
+- [Ultralytics YOLO & SAM Dokümantasyonu](https://docs.ultralytics.com/)
+- [Hugging Face Transformers (CLIP & Depth Anything)](https://huggingface.co/docs/transformers/)

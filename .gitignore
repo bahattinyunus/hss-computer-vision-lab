@@ -23,7 +23,9 @@ kilit_ani.jpg
 *.out.png
 *.pt
 *.onnx
+*.ply
 runs/
+hard_examples/
 
 # İşletim sistemi dosyaları
 .DS_Store
