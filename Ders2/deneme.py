@@ -12,11 +12,11 @@ import cv2 as cv          # OpenCV kütüphanesi (görüntü işleme fonksiyonla
 import numpy as np        # NumPy kütüphanesi (matris ve çekirdek/kernel oluşturma)
 
 # 1. Görüntüyü diskten BGR (Mavi-Yeşil-Kırmızı) formatında oku
-img = cv.imread('Resources/Photos/lady.jpg')
+img = cv.imread('../Resources/Photos/lady.jpg')
 
 # Dosya bulunamazsa `imread` hata vermez, `None` döndürür; bunu kontrol etmek iyi alışkanlıktır
 if img is None:
-    raise FileNotFoundError("Görüntü bulunamadı! Dosya yolunu kontrol et: Resources/Photos/lady.jpg")
+    raise FileNotFoundError("Görüntü bulunamadı! Dosya yolunu kontrol et: ../Resources/Photos/lady.jpg")
 
 # 2. Görüntüyü 3 kanallı BGR'den tek kanallı gri tona (Grayscale) çevir
 #    Kenar bulma algoritmaları renge değil parlaklık değişimine bakar; gri ton 3 kat daha hızlıdır
