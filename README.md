@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <p align="center">
   <img src="assets/lab_banner.jpg" alt="HSS Computer Vision Lab - 16 Derslik Tam Külliyat Banner" width="100%" />
 </p>
