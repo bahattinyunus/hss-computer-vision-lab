@@ -227,3 +227,10 @@ hss-computer-vision-lab/
 - [OpenCV Resmi Python Dokümantasyonu](https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html)
 - [Ultralytics YOLO & SAM Dokümantasyonu](https://docs.ultralytics.com/)
 - [Hugging Face Transformers (CLIP & Depth Anything)](https://huggingface.co/docs/transformers/)
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
